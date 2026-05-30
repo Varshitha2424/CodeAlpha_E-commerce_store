@@ -1,0 +1,144 @@
+.product-detail {
+  max-width: 1000px;
+  margin: 48px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.product-detail img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s;
+}
+
+.product-detail img:hover {
+  transform: scale(1.02);
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.detail-category {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #6c63ff;
+  font-weight: 700;
+  background: #f0eeff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  width: fit-content;
+}
+
+.detail-info h1 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1.2;
+}
+
+.detail-price {
+  font-size: 32px;
+  font-weight: 800;
+  color: #6c63ff;
+}
+
+.detail-desc {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.8;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #6c63ff;
+}
+
+.detail-stock {
+  font-size: 13px;
+  color: #27ae60;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detail-stock::before {
+  content: '✓';
+  background: #27ae60;
+  color: white;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
+
+.btn-add-cart {
+  padding: 16px 32px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.3px;
+}
+
+.btn-add-cart:hover {
+  background: #574fd6;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.4);
+}
+
+.btn-add-cart:active {
+  transform: translateY(0);
+}
+
+.error {
+  text-align: center;
+  padding: 60px;
+  color: #e74c3c;
+  font-size: 18px;
+}
+
+/* Back button */
+.back-btn {
+  background: none;
+  border: none;
+  color: #6c63ff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.back-btn:hover { text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin: 24px auto;
+  }
+
+  .detail-info h1 { font-size: 22px; }
+  .detail-price   { font-size: 24px; }
+}

@@ -1,0 +1,32 @@
+.hero {
+  background: linear-gradient(135deg, #6c63ff 0%, #3f3d92 100%);
+  padding: 80px 40px; text-align: center; color: #fff;
+}
+
+.hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 16px; }
+.hero p  { font-size: 18px; opacity: .85; margin-bottom: 32px; }
+
+.hero button {
+  background: #fff; color: #6c63ff;
+  padding: 14px 36px; border: none; border-radius: 30px;
+  font-size: 16px; font-weight: 700;
+}
+
+.hero button:hover { transform: scale(1.04); }
+
+.featured { padding: 60px 40px; }
+.featured h2 { font-size: 28px; margin-bottom: 24px; }
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.view-all {
+  display: block; margin: 32px auto 0;
+  background: none; border: 2px solid #6c63ff; color: #6c63ff;
+  padding: 12px 32px; border-radius: 8px; font-size: 15px; font-weight: 600;
+}
+
+.view-all:hover { background: #6c63ff; color: #fff; }

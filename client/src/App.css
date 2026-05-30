@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+.main-content { min-height: calc(100vh - 120px); }
+
+.loading {
+  display: flex; justify-content: center; align-items: center;
+  height: 200px; font-size: 18px; color: #6c63ff;
+}
+
+.error-msg {
+  background: #fee; color: #c33; border: 1px solid #fcc;
+  padding: 10px 14px; border-radius: 8px; margin-bottom: 12px;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+
+input {
+  font-family: inherit;
+  font-size: 14px;
+}
